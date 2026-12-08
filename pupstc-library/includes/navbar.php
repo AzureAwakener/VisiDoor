@@ -1,15 +1,15 @@
-<?php $page = $page ?? ''; ?>
+<?php $page = $page ?? ""; ?>
 
 <div class="navbar navbar-expand">
   <div class="container-fluid px-4">
     <a
       class="navbar-brand m-0"
-      href="/VisiDoor/pupstc-library/index.php"
+      href="<?= BASE_URL ?>/index.php"
       aria-label="PUPSTC Library Home"
     >
       <img
         class="school-logo"
-        src="/VisiDoor/pupstc-library/assets/img/pup-logo.svg"
+        src="<?= ASSETS_DIR ?>/img/pup-logo.svg"
         alt="PUP"
         width="65"
         height="65"

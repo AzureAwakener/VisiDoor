@@ -1,6 +1,4 @@
-<?php
-include "../../config.php";
-?>
+<?php include "../../config.php"; ?>
 
 <!doctype html>
 <html lang="en">
@@ -8,16 +6,17 @@ include "../../config.php";
     <title>Admin Dashboard | PUPSTC Library</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="<?= ASSETS_DIR ?>/img/pup-logo.svg">
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
-    <link rel="stylesheet" href="/VisiDoor/pupstc-library/assets/css/admin.css" />
+    <link rel="stylesheet" href="<?= ASSETS_DIR ?>/css/admin.css" />
   </head>
   <body>
-    <?php include ROOT_DIR . "/pupstc-library/includes/navbar.php"; ?>
+    <?php include INCLUDES_DIR . "/navbar.php"; ?>
 
     <div class="container-fluid dashboard-container">
       <div class="welcome-section">

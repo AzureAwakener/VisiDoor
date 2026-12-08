@@ -11,11 +11,7 @@ $page = "index";
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/png" href="<?= ASSETS_DIR ?>/img/pup-logo.svg">
     <link href="<?= BS_CSS ?>" rel="stylesheet" />
-    <!--TODO: make this work offline-->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
+    <link rel="stylesheet" href="<?= FA_CSS ?>" />
     <link rel="stylesheet" href="<?= ASSETS_DIR ?>/css/style.css" />
   </head>
 

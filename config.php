@@ -14,4 +14,10 @@ define(
     "BS_JS",
     "/VisiDoor/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
 );
+
+// fontawesome
+define(
+    "FA_CSS",
+    "/VisiDoor/node_modules/@fortawesome/fontawesome-free/css/all.min.css",
+);
 ?>

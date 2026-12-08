@@ -1,3 +1,8 @@
+<?php
+include "../config.php";
+$page = "index";
+?>
+
 <!doctype html>
 <html lang="en" data-bs-theme="light">
   <head>

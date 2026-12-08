@@ -1,3 +1,14 @@
+/* Navigation Bar */
+.navbar {
+    background-color: #a52222;
+    min-height: 65px;
+}
+
+.school-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
 /* General */
 

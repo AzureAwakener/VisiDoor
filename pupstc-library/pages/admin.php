@@ -1,3 +1,7 @@
+<?php
+include "../../config.php";
+?>
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -10,10 +14,10 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
-    <link rel="stylesheet" href="/pupstc-library/assets/css/admin.css" />
+    <link rel="stylesheet" href="/VisiDoor/pupstc-library/assets/css/admin.css" />
   </head>
   <body>
-    <?php include("includes/navbar.php"); ?>
+    <?php include ROOT_DIR . "/pupstc-library/includes/navbar.php"; ?>
 
     <div class="container-fluid dashboard-container">
       <div class="welcome-section">

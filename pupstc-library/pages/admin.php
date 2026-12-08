@@ -1,24 +1,25 @@
-<?php include "../../config.php"; ?>
+<?php
+include "../../config.php";
+$pageTitle = "Admin Dashboard | PUPSTC Library";
+
+// FIXME: name after login system is working
+$name = "bob";
+?>
 
 <!doctype html>
 <html lang="en">
   <head>
-    <title>Admin Dashboard | PUPSTC Library</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" href="<?= ASSETS_DIR ?>/img/pup-logo.svg">
-    <link
-      href="<?= BS_CSS ?>"
-      rel="stylesheet"
-    />
+    <?php include INCLUDES_DIR . '/head.php'; ?>
     <link rel="stylesheet" href="<?= ASSETS_DIR ?>/css/admin.css" />
   </head>
+
   <body>
     <?php include INCLUDES_DIR . "/navbar.php"; ?>
 
     <div class="container-fluid dashboard-container">
       <div class="welcome-section">
-        <h1>Welcome [NAME]</h1>
+        <!--FIXME: name after login system is working-->
+        <h1>Welcome <?= $name ?></h1>
       </div>
 
       <!-- Statistics Cards -->

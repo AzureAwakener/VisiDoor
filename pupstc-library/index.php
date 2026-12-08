@@ -1,23 +1,19 @@
 <?php
 include "../config.php";
-$page = "index";
+$pageTitle = "VisiDoor | Home Page";
 ?>
 
 <!doctype html>
 <html lang="en" data-bs-theme="light">
   <head>
-    <title>VisiDoor | Home Page</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/png" href="<?= ASSETS_DIR ?>/img/pup-logo.svg">
-    <link href="<?= BS_CSS ?>" rel="stylesheet" />
-    <link rel="stylesheet" href="<?= FA_CSS ?>" />
+    <?php include INCLUDES_DIR . "/head.php"; ?>
     <link rel="stylesheet" href="<?= ASSETS_DIR ?>/css/style.css" />
   </head>
 
   <body>
     <?php include INCLUDES_DIR . "/navbar.php"; ?>
 
+    <!--TODO: maybe use a json and loop over data here-->
     <div class="container-fluid px-4 px-md-5">
       <h1 class="page-title">Welcome to PUPSTC Library</h1>
       <div class="row justify-content-center g-4">
@@ -172,8 +168,6 @@ $page = "index";
       </div>
     </div>
 
-    <script
-      src="<?= BS_JS ?>"
-    ></script>
+    <script src="<?= BS_JS ?>" ></script>
   </body>
 </html>

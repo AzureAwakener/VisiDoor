@@ -41,16 +41,63 @@ $pageTitle = "VisiDoor | Home Page";
                 />
               </div>
 
-              <div class="mb-3">
-                <label for="visitorName" class="form-label">
-                  Name <span class="text-danger">*</span>
-                </label>
-                <input
-                  type="text"
-                  class="form-control"
-                  id="visitorName"
-                  required
-                />
+              <div class="row g-2">
+                  <div class="col-md-6">
+                      <label for="firstName" class="form-label">
+                          First Name <span class="text-danger">*</span>
+                      </label>
+                      <input
+                          type="text"
+                          class="form-control"
+                          id="firstName"
+                          name="first_name"
+                          placeholder="First Name"
+                          required>
+                  </div>
+
+                  <div class="col-md-6">
+                      <label for="middleName" class="form-label">
+                          Middle Name
+                      </label>
+                      <input
+                          type="text"
+                          class="form-control"
+                          id="middleName"
+                          name="middle_name"
+                          placeholder="Middle Name (Optional)">
+                  </div>
+
+                  <div class="col-md-8">
+                      <label for="lastName" class="form-label">
+                          Last Name <span class="text-danger">*</span>
+                      </label>
+                      <input
+                          type="text"
+                          class="form-control"
+                          id="lastName"
+                          name="last_name"
+                          placeholder="Last Name"
+                          required>
+                  </div>
+
+                  <div class="col-md-4">
+                      <label for="suffix" class="form-label">
+                          Suffix
+                      </label>
+                      <select
+                          class="form-select"
+                          id="suffix"
+                          name="suffix">
+
+                          <option value="" selected>None</option>
+                          <option value="Jr.">Jr.</option>
+                          <option value="Sr.">Sr.</option>
+                          <option value="II">II</option>
+                          <option value="III">III</option>
+                          <option value="IV">IV</option>
+                          <option value="V">V</option>
+                      </select>
+                  </div>
               </div>
 
               <div class="mb-3">

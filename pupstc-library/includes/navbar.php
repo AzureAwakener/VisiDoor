@@ -1,4 +1,4 @@
-<?php $page = $page ?? ""; ?>
+<?php $pageTitle = $pageTitle ?? ""; ?>
 
 <div class="navbar navbar-expand">
   <div class="container-fluid px-4">
@@ -16,7 +16,7 @@
       />
     </a>
 
-    <?php if ($page === "index"): ?>
+    <?php if ($pageTitle === "VisiDoor | Home Page"): ?>
     <button
       class="btn admin-btn rounded"
       type="button"

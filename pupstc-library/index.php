@@ -8,6 +8,7 @@ $pageTitle = "VisiDoor | Home Page";
   <head>
     <?php include INCLUDES_DIR . "/head.php"; ?>
     <link rel="stylesheet" href="<?= ASSETS_DIR ?>/css/style.css" />
+    <link rel="stylesheet" href="<?= FA_CSS ?>" />
   </head>
 
   <body>

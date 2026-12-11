@@ -8,7 +8,7 @@ define("INCLUDES_DIR", ROOT_DIR . "/includes");
 define("BASE_URL", "/VisiDoor/pupstc-library");
 define("ASSETS_DIR", BASE_URL . "/assets");
 
-//  bootstrap
+// bootstrap
 define("BS_CSS", "/VisiDoor/node_modules/bootstrap/dist/css/bootstrap.min.css");
 define(
     "BS_JS",

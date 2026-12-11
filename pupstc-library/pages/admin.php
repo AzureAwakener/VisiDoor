@@ -9,7 +9,7 @@ $name = "bob";
 <!doctype html>
 <html lang="en">
   <head>
-    <?php include INCLUDES_DIR . '/head.php'; ?>
+    <?php include INCLUDES_DIR . "/head.php"; ?>
     <link rel="stylesheet" href="<?= ASSETS_DIR ?>/css/admin.css" />
   </head>
 

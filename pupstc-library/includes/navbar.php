@@ -1,5 +1,33 @@
 <?php $pageTitle = $pageTitle ?? ""; ?>
 
+<style>
+  .navbar {
+    background-color: #a52222;
+    min-height: 65px;
+}
+
+  .school-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+  .admin-btn {
+    background-color: #fff;
+    color: #a52222;
+    border: none;
+    border-radius: 0;
+    font-size: 18px;
+    width: 45px;
+    height: 38px;
+}
+
+  .admin-btn:hover {
+    background-color: #e9e9e9;
+    color: #811919;
+}
+</style>
+
 <div class="navbar navbar-expand">
   <div class="container-fluid px-4">
     <a

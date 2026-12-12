@@ -1,5 +1,5 @@
 <?php
-include "../../config.php";
+require_once "../../config.php";
 $page = "Admin Dashboard";
 
 // FIXME: name after login system is working

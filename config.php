@@ -11,13 +11,12 @@ define("ASSETS_DIR", BASE_URL . "/assets");
 // bootstrap
 define("BS_CSS", "/VisiDoor/node_modules/bootstrap/dist/css/bootstrap.min.css");
 define(
-    "BS_JS",
-    "/VisiDoor/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
+  "BS_JS",
+  "/VisiDoor/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
 );
 
 // fontawesome
 define(
-    "FA_CSS",
-    "/VisiDoor/node_modules/@fortawesome/fontawesome-free/css/all.min.css",
+  "FA_CSS",
+  "/VisiDoor/node_modules/@fortawesome/fontawesome-free/css/all.min.css",
 );
-?>

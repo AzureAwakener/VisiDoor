@@ -44,7 +44,7 @@
       />
     </a>
 
-    <?php if ($pageTitle === "VisiDoor | Home Page"): ?>
+    <?php if ($page === "Home"): ?>
     <button
       class="btn admin-btn rounded"
       type="button"

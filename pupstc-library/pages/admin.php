@@ -1,6 +1,6 @@
 <?php
 include "../../config.php";
-$pageTitle = "Admin Dashboard | PUPSTC Library";
+$page = "Admin Dashboard";
 
 // FIXME: name after login system is working
 $name = "bob";

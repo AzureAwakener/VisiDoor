@@ -1,6 +1,6 @@
-<?php $pageTitle = $pageTitle ?? "VisiDoor"; ?>
+<?php $page = $page ?? ""; ?>
 
-<title><?= $pageTitle ?></title>
+<title>Visidoor | <?= $page ?></title>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="icon" type="image/png" href="<?= ASSETS_DIR ?>/img/pup-logo.svg">

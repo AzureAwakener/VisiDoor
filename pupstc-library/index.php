@@ -1,6 +1,6 @@
 <?php
 include "../config.php";
-$pageTitle = "VisiDoor | Home Page";
+$page = "Home";
 ?>
 
 <!doctype html>

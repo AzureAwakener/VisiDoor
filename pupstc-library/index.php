@@ -6,13 +6,13 @@ $page = "Home";
 <!doctype html>
 <html lang="en" data-bs-theme="light">
   <head>
-    <?php include INCLUDES_DIR . "/head.php"; ?>
+    <?php include INCLUDES_DIR . "/layout/head.php"; ?>
     <link rel="stylesheet" href="<?= ASSETS_DIR ?>/css/style.css" />
     <link rel="stylesheet" href="<?= FA_CSS ?>" />
   </head>
 
   <body>
-    <?php include INCLUDES_DIR . "/navbar.php"; ?>
+    <?php include INCLUDES_DIR . "/layout/navbar.php"; ?>
 
     <!--TODO: maybe use a json and loop over data here-->
     <div class="container-fluid px-4 px-md-5">

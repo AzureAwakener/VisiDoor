@@ -28,6 +28,31 @@ body {
   font-weight: 400;
 }
 
+/* Dashboard Navigation Tabs */
+.dashboard-tabs {
+    border-bottom: 2px solid #dee2e6;
+}
+
+.dashboard-tabs .nav-link {
+    color: #555;
+    font-weight: 500;
+    border: none;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    padding: 12px 20px;
+}
+
+.dashboard-tabs .nav-link:hover {
+    color: #a52222;
+    border-bottom-color: #e5baba;
+}
+
+.dashboard-tabs .nav-link.active {
+    color: #a52222;
+    background-color: transparent;
+    border-bottom: 3px solid #a52222;
+}
+
 /* Summary Cards */
 .summary-section {
   margin-bottom: 15px;
@@ -182,4 +207,21 @@ body {
   height: 130px;
   border-radius: 50%;
   background: conic-gradient(#a52222 0% 75%, #d5a2a2 75% 93%, #777777 93% 100%);
+}
+
+/* Change Log */
+.change-log-section {
+    margin-bottom: 1.5rem;
+}
+
+.change-log-section .text-muted {
+    margin-bottom: 1.25rem;
+}
+
+.change-log-section .table {
+    vertical-align: middle;
+}
+
+.change-log-section th {
+    white-space: nowrap;
 }

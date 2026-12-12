@@ -22,152 +22,88 @@ $name = "bob";
         <h1>Welcome <?= $name ?></h1>
       </div>
 
-      <!-- Statistics Cards -->
-      <div class="row g-3 summary-section">
-        <div class="col-6 col-lg-3">
-          <div class="summary-card">
-            <h2>Total Visitors</h2>
-            <p>0</p>
-          </div>
+      <!-- Dashboard Navigation Tabs -->
+      <ul class="nav nav-tabs dashboard-tabs mb-4" id="dashboardTabs" role="tablist">
+
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link active"
+            id="overview-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#overview"
+            type="button"
+            role="tab"
+            aria-controls="overview"
+            aria-selected="true"
+          >
+            Overview
+          </button>
+        </li>
+
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="visitor-logs-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#visitor-logs"
+            type="button"
+            role="tab"
+            aria-controls="visitor-logs"
+            aria-selected="false"
+          >
+            Visitor Logs
+          </button>
+        </li>
+
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="change-log-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#change-log"
+            type="button"
+            role="tab"
+            aria-controls="change-log"
+            aria-selected="false"
+          >
+            Change Log
+          </button>
+        </li>
+      </ul>
+
+        <div class="tab-content" id="dashboardTabsContent">
+
+        <!-- OVERVIEW TAB -->
+        <div
+          class="tab-pane fade show active"
+          id="overview"
+          role="tabpanel"
+          aria-labelledby="overview-tab"
+          tabindex="0"
+        >
+          <?php include INCLUDES_DIR . "/tab-contents/overview.php"; ?>
         </div>
 
-        <div class="col-6 col-lg-3">
-          <div class="summary-card">
-            <h2>Total Unique Visitors</h2>
-            <p>0</p>
-          </div>
+        <!-- VISITOR LOGS TAB -->
+        <div
+          class="tab-pane fade"
+          id="visitor-logs"
+          role="tabpanel"
+          aria-labelledby="visitor-logs-tab"
+          tabindex="0"
+        >
+          <?php include INCLUDES_DIR . "/tab-contents/visitor-logs.php"; ?>
         </div>
 
-        <div class="col-6 col-lg-3">
-          <div class="summary-card">
-            <h2>Monthly Visits</h2>
-            <p>0</p>
-          </div>
-        </div>
-
-        <div class="col-6 col-lg-3">
-          <div class="summary-card">
-            <h2>Satisfaction Rate</h2>
-            <p>0%</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Visitor Logs -->
-      <div class="content-panel visitor-logs-section">
-        <h2 class="panel-title">Visitor Logs</h2>
-
-        <!-- Search Filters -->
-        <div class="row g-2 filter-row">
-          <div class="col-12 col-sm-4 col-md-3">
-            <input
-              type="search"
-              class="form-control filter-control"
-              placeholder="Search Name"
-            />
-          </div>
-
-          <div class="col-12 col-sm-4 col-md-2">
-            <input type="date" class="form-control filter-control" />
-          </div>
-
-          <div class="col-12 col-sm-4 col-md-2">
-            <select class="form-select filter-control">
-              <option selected disabled>Date & Time</option>
-              <option>Newest First</option>
-              <option>Oldest First</option>
-            </select>
-          </div>
-        </div>
-
-        <!-- Visitor Table -->
-        <div class="table-responsive">
-          <table class="table table-bordered visitor-table mb-0">
-            <thead>
-              <tr>
-                <th>Name</th>
-                <th>Program</th>
-                <th>Section</th>
-                <th>Reason for Visit</th>
-                <th>Time In</th>
-              </tr>
-            </thead>
-
-            <tbody>
-              <tr>
-                <td colspan="5"></td>
-              </tr>
-              <tr>
-                <td colspan="5"></td>
-              </tr>
-              <tr>
-                <td colspan="5"></td>
-              </tr>
-              <tr>
-                <td colspan="5"></td>
-              </tr>
-              <tr>
-                <td colspan="5"></td>
-              </tr>
-              <tr>
-                <td colspan="5"></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <!-- Pagination Placeholder -->
-        <div class="table-footer">
-          <span>Showing visitor records</span>
-
-          <div class="pagination-controls">
-            <button class="pagination-btn" type="button" disabled>
-              &#9664;
-            </button>
-
-            <button class="pagination-btn" type="button" disabled>
-              &#9654;
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Dashboard Charts Static Codes for Placeholder Display -->
-      <div class="row g-4 chart-section">
-        <!-- Monthly Visits -->
-        <div class="col-12 col-md-6">
-          <div class="content-panel chart-panel">
-            <h2 class="panel-title">Monthly Visits</h2>
-
-            <div class="chart-container">
-              <!-- Static SVG Line Chart -->
-              <svg
-                viewBox="0 0 400 220"
-                class="line-chart"
-                preserveAspectRatio="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <polyline
-                  points="0,190 70,115 155,165 250,55 315,105 400,75"
-                  fill="none"
-                  stroke="#555555"
-                  stroke-width="1.5"
-                />
-              </svg>
-            </div>
-          </div>
-        </div>
-
-        <!-- Monthly Satisfaction -->
-        <div class="col-12 col-md-6">
-          <div class="content-panel chart-panel">
-            <h2 class="panel-title">Monthly Satisfaction</h2>
-
-            <div class="chart-container satisfaction-chart">
-              <!-- Static Chart Placeholder -->
-              <div class="satisfaction-placeholder"></div>
-            </div>
-          </div>
+        <!-- CHANGE LOGS TAB -->
+        <div
+          class="tab-pane fade"
+          id="change-log"
+          role="tabpanel"
+          aria-labelledby="change-log-tab"
+          tabindex="0"
+        >
+          <?php include INCLUDES_DIR . "/tab-contents/change-logs.php"; ?>
         </div>
       </div>
     </div>

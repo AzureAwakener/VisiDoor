@@ -1,6 +1,8 @@
 <?php
 require_once "../config.php";
 $page = "Home";
+
+require_once INCLUDES_DIR . "/db/db.php";
 ?>
 
 <!doctype html>

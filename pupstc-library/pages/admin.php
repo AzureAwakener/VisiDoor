@@ -1,4 +1,6 @@
 <?php
+// TODO: session thingie
+
 require_once "../../config.php";
 $page = "Admin Dashboard";
 

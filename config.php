@@ -1,5 +1,5 @@
 <?php
-/* include this first to everything that uses php */
+/* include this first to every webpage */
 // for php stuff
 define("ROOT_DIR", __DIR__);
 define("INCLUDES_DIR", ROOT_DIR . "/pupstc-library/includes");
